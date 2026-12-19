@@ -55,3 +55,6 @@ sentinel-x/
 - `docs/monitoring.md` — Prometheus / Grafana (C)
 - `docs/endpoints.md` — cartographie des routes (A)
 - `tests/README.md` · `traffic/README.md` — tests & trafic (C)
+
+## Contribution personnelle
+Déploiement de Wazuh, lecture des logs et setup des alertes personnalisées
